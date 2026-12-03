@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <img alt="最新" src="https://img.shields.io/badge/最新-2026--12--02-2563eb">
-  <img alt="日报篇数" src="https://img.shields.io/badge/日报-1797%20篇-0f766e">
+  <img alt="最新" src="https://img.shields.io/badge/最新-2026--12--03-2563eb">
+  <img alt="日报篇数" src="https://img.shields.io/badge/日报-1798%20篇-0f766e">
   <img alt="更新频率" src="https://img.shields.io/badge/更新-每天12点-b45309">
   <img alt="归档跨度" src="https://img.shields.io/badge/归档-2022--至今-8250df">
 </p>
@@ -25,11 +25,11 @@
 ---
 
 ## 最新
-**[2026-12-02](./2026/12/2026-12-02.md)**（星期三）
+**[2026-12-03](./2026/12/2026-12-03.md)**（星期四）
 
-- **英伟达 GTC 华盛顿的十五项公告** — Kyber Galaxy 把 Vera Rubin NVL72 送进近地轨道卫星（72 颗 Rubin GPU + 36 颗 Vera CPU，全太阳能供电）；与 Cerebras 多年战略合作（GB300 NVL72 提示处理 + CS-3 生成）；预告 Nemotron 4 家族，Super 预计 2027 年初先推
-- **亚马逊首个开放权重模型 Ergo** — 总参数 1.1 万亿、每 token 激活 550 亿、100 万 token 上下文；Bedrock 每百万输入 1 美元、输出 3 美元、400+ token/s；官方页 DeepSWE pass@1 74.2，标为开放权重模型最好成绩
-- **OpenAI 与 AWS 扩大合作** — GPT-6 Cyber 经 Daybreak Red、GPT-6 Sol 与 GPT-6 Luna 经 Daybreak Blue 上线 Bedrock，GPT-6.2 Cyber 即将接入；最高 2500 万美元 OpenAI 资助 AWS 额度，每家合资格客户 5 万美元
+- **OpenAI 发布企业侧前沿模型需求研究** — 4 月 20 日至 11 月 22 日，每活跃企业用户每周对前沿模型的请求量增长 3.5 倍，整体请求量只增长 1.4 倍；研发部门用户的消息占比是普通企业用户的 1.18 倍
+- **Google 发布 Gemini 4 Live 与 Live Translate** — 首段回复 0.39 秒、比上代快三倍以上，Live Translate 启动 1.83 秒；70 多种语言、2000 多个预置音色；Tau-Voice 2.0 得分 79.6%，在 Artificial Analysis 排名第四
+- **AWS 与 Anthropic 让 Claude 首次进入客户机房** — 经 AI Factories 与 Bedrock 提供本地化部署，并推出 Claude Managed Agents for Amazon Bedrock；亚马逊称自研硬件 Nitro v7 是 Anthropic 放行的原因之一
 
 ## 归档## 归档
 
@@ -39,7 +39,7 @@
 | [2023](./2023) | 365 | 2023-01-01 ~ 2023-12-31 | [2023-12-31](./2023/12/2023-12-31.md) |
 | [2024](./2024) | 366 | 2024-01-01 ~ 2024-12-31 | [2024-12-31](./2024/12/2024-12-31.md) |
 | [2025](./2025) | 365 | 2025-01-01 ~ 2025-12-31 | [2025-12-31](./2025/12/2025-12-31.md) |
-| [2026](./2026) | 336 | 2026-01-01 ~ 2026-12-02 | [2026-12-02](./2026/12/2026-12-02.md) |
+| [2026](./2026) | 337 | 2026-01-01 ~ 2026-12-03 | [2026-12-03](./2026/12/2026-12-03.md) |
 
 完整月度索引（逐月篇数与链接）见 [ARCHIVE.md](./ARCHIVE.md)。
 
